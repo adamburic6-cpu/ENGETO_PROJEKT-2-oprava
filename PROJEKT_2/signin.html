@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="lista">
+      <a href="index.html">
+        <img class="logo" src="images/netflix-logo.png" alt="logo"
+      /></a>
+      <a class="lista_btn" href="index.html">Úvodní strana</a>
+    </header>
+    <form class="formular" id="registracni-formular">
+      <input
+        id="jmeno"
+        name="jmeno"
+        type="text"
+        placeholder="Křestní jméno"
+        required
+      />
+      <input
+        id="prijmeni"
+        name="prijmeni"
+        type="text"
+        placeholder="Příjmení"
+        required
+      />
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="Přihlašovací e-mail"
+        required
+      />
+      <input
+        id="heslo"
+        name="heslo"
+        type="password"
+        placeholder="Vaše heslo"
+        required
+      />
+      <input
+        id="heslo-znovu"
+        name="heslo-znovu"
+        type="password"
+        placeholder="Heslo znovu"
+        required
+      />
+      <button class="btn-odeslat" type="submit">Odeslat</button>
+    </form>
+    <script src="script.js" defer></script>
+  </body>
+</html>

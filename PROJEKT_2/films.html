@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="lista">
+      <a href="index.html">
+        <img class="logo" src="images/netflix-logo.png" alt="logo"
+      /></a>
+    </header>
+
+    <div class="home">
+      <a class="home_btn" href="index.html">Úvodní strana</a>
+    </div>
+
+    <select class="vyber" id="vyber">
+      <option value="">Vyberte možnost</option>
+      <option value="girl">Girl</option>
+      <option value="boy">Boy</option>
+      <option value="avengers">Avengers</option>
+      <option value="horor">Horor</option>
+    </select>
+
+    <!-- PŘEHLED FILMŮ -->
+    <section class="film-search-section">
+      <div class="content-wrapper">
+        <div class="film-items" id="search-results"></div>
+      </div>
+    </section>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

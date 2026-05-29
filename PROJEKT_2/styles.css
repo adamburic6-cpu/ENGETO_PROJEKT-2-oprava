@@ -1,0 +1,363 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-background: black;
+  --main-color: white;
+}
+
+body {
+  color: var(--main-color);
+  text-align: center;
+  width: 100%;
+}
+
+.lista {
+  position: fixed;
+  height: 4em;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 18px;
+  background: var(--main-background);
+}
+
+.logo {
+  height: 3em;
+  width: auto;
+  display: block;
+}
+
+.lista_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--main-color);
+  background-color: rgb(214, 28, 28);
+  height: 2em;
+  width: auto;
+  padding: 0 18px;
+  border-radius: 2px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.start {
+  padding-top: 2em;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  line-height: 3em;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.181),
+      rgba(0, 0, 0, 0.82),
+      rgba(0, 0, 0, 0.927)
+    ),
+    url("images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+h1 {
+  text-align: center;
+  align-items: center;
+  font-size: 3em;
+}
+
+.uz-od {
+  font-size: 1.8em;
+}
+
+.pole {
+  display: flex;
+  max-width: 80%;
+  align-items: baseline;
+  gap: 1em;
+}
+
+.btn-zacit {
+  align-items: center;
+  justify-content: center;
+  color: var(--main-color);
+  background-color: rgb(214, 28, 28);
+  height: 42px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 2px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+input {
+  width: min(520px, 90vw);
+  max-width: 100%;
+  height: 3em;
+  color: var(--main-color);
+  background-color: var(--main-background);
+  border-color: white;
+  border-style: solid;
+}
+
+.arrow {
+  position: fixed;
+  right: 2em;
+  bottom: 2em;
+  z-index: 9999;
+
+  width: 50px;
+  height: 50px;
+
+  color: rgb(214, 28, 28);
+  text-decoration: none;
+
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(15px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.arrow.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.arrow svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.4));
+}
+
+.posters {
+  background: #000;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  padding: 2em 1em;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+@media (min-width: 767px) {
+  .posters {
+    flex-direction: row;
+  }
+}
+
+.posters > img {
+  width: clamp(180px, 30vw, 320px);
+  height: auto;
+  display: block;
+}
+
+.posters > img:hover {
+  cursor: pointer;
+  transform: scale(1.06);
+}
+
+.tlacitko {
+  flex: 0 0 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-najit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 11em;
+  font-size: large;
+  text-decoration: none;
+  color: var(--main-color);
+  background-color: rgb(214, 28, 28);
+  height: 42px;
+  padding: 0 10px;
+  border-radius: 2px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer {
+  background: var(--main-background);
+  padding: 40px 16px;
+}
+
+.footer_link {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 14px;
+}
+
+.footer_link a {
+  width: 25%;
+  box-sizing: border-box;
+  color: var(--main-color);
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .footer_link a {
+    width: 50%;
+  }
+}
+
+/* SIGNIN SEKCE */
+
+:root {
+  --main-background: black;
+  --main-color: white;
+}
+
+body {
+  background-color: var(--main-background);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.formular {
+  display: flex;
+  background-color: var(--main-background);
+  color: var(--main-color);
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.5em;
+  min-height: 100vh;
+}
+
+.formular > input {
+  background-color: var(--main-background);
+  border: 2px solid white;
+  color: var(--main-color);
+  width: 23em;
+  height: 2em;
+}
+
+.formular > input.input-valid {
+  border: 3px solid #2ecc71;
+}
+
+.formular > input.input-invalid {
+  border: 3px solid #e74c3c;
+}
+
+.btn-odeslat {
+  background-color: rgb(214, 28, 28);
+  color: var(--main-color);
+  width: 24em;
+  height: 2em;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* SEKCE FILMY */
+
+body {
+  background-color: var(--main-background);
+}
+
+.home {
+  margin-top: 8em;
+  margin-bottom: 3em;
+}
+
+.home_btn {
+  background-color: rgb(214, 28, 28);
+  color: var(--main-color);
+  height: 2.5em;
+  border-radius: 1px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.3em;
+  text-decoration: none;
+}
+
+.vyber {
+  background: #0b0b0b;
+  color: #fff;
+
+  border: 2px solid rgb(214, 28, 28);
+  border-radius: 2px;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  padding: 0.2em;
+}
+
+/* focus stav */
+.select-wrap select:focus {
+  box-shadow:
+    0 0 0 3px rgba(214, 28, 28, 0.35),
+    0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.film-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+.film-item {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  transform: rotate(-8deg);
+  transition: transform 0.3s ease;
+  padding: 20px 1em;
+  box-sizing: border-box;
+}
+
+.film-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.film-item:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .film-items {
+    grid-template-columns: 1fr;
+    max-width: 300px;
+    margin: 0 auto;
+    gap: 30px;
+  }
+
+  .film-item {
+    transform: rotate(0deg);
+  }
+}
